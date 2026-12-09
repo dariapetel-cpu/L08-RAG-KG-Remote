@@ -1,0 +1,20 @@
+{
+  "build_nobel.py": {
+    "mtime": 1796825937.1148582,
+    "seen": 1796826833.866863,
+    "ast_hash": "4bc0c5c653d8cd160be899ca5dc9e8de",
+    "semantic_hash": "4bc0c5c653d8cd160be899ca5dc9e8de"
+  },
+  "graphify-out/converted/nobel_622da880.md": {
+    "mtime": 1796826684.4321895,
+    "seen": 1796826833.866872,
+    "ast_hash": "da5c12d4fe2dabf4b3f297af34d9abff",
+    "semantic_hash": "da5c12d4fe2dabf4b3f297af34d9abff"
+  },
+  "step-04-wikipedia.webp": {
+    "mtime": 1796826500.9349065,
+    "seen": 1796826833.8668768,
+    "ast_hash": "d23dd49cca0e79801facdbf0034449fe",
+    "semantic_hash": "d23dd49cca0e79801facdbf0034449fe"
+  }
+}

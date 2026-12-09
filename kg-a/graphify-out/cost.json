@@ -1,0 +1,19 @@
+{
+  "runs": [
+    {
+      "date": "2026-12-09T14:38:44.379974+00:00",
+      "input_tokens": 52194,
+      "output_tokens": 0,
+      "files": 2
+    },
+    {
+      "date": "2026-12-09T14:47:26.309217+00:00",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "files": 2,
+      "note": "Country-node rebuild: countries.xlsx parsed deterministically with openpyxl; no LLM extraction tokens. Code AST and the 14 earlier semantic nodes were served from cache. Orchestrating-session token usage is not measurable here."
+    }
+  ],
+  "total_input_tokens": 52194,
+  "total_output_tokens": 0
+}

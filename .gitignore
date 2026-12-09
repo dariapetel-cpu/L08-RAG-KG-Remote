@@ -1,0 +1,18 @@
+# Excel lock files
+~$*
+.~lock.*
+# macOS
+.DS_Store
+# Python caches
+__pycache__/
+*.pyc
+# graphify caches
+graphify-out/cache/
+**/graphify-out/cache/
+# credentials / local secrets
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+.claude/settings.local.json
